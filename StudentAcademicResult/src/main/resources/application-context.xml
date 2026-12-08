@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<beans xmlns="http://www.springframework.org/schema/beans"
+       xmlns:context="http://www.springframework.org/schema/context"
+       xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+       xsi:schemaLocation="
+       http://www.springframework.org/schema/beans
+       https://www.springframework.org/schema/beans/spring-beans.xsd
+       http://www.springframework.org/schema/context
+       https://www.springframework.org/schema/context/spring-context.xsd">
+       
+       
+       <bean id="address" class="com.nit.Address">
+       		<constructor-arg value="12-B"></constructor-arg>
+       		<constructor-arg value="Lake View Road"></constructor-arg>
+       		<constructor-arg value="Hyderabad"></constructor-arg>
+       		<constructor-arg value="Telangana"></constructor-arg>
+       		<constructor-arg value="500001"></constructor-arg>
+       </bean>
+       
+       <bean id="student" class="com.nit.Student">
+       		<property name="name" value="Aakash"></property>
+       		<property name="rollNum" value="1"></property>
+       		<property name="math_Marks" value="80"></property>
+       		<property name="science_Marks" value="85"></property>
+       		<property name="english_Marks" value="75"></property>
+       		<property name="PHE_Marks" value="90"></property>
+       		<property name="nativLang_Marks" value="90"></property>
+       		<property name="address" ref="address"></property>
+       </bean>
+</beans>

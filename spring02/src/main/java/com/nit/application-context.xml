@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<beans xmlns="http://www.springframework.org/schema/beans"
+       xmlns:context="http://www.springframework.org/schema/context"
+       xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+       xsi:schemaLocation="
+       http://www.springframework.org/schema/beans
+       https://www.springframework.org/schema/beans/spring-beans.xsd
+       http://www.springframework.org/schema/context
+       https://www.springframework.org/schema/context/spring-context.xsd">
+
+    <bean id="student" class="com.nit.Student">
+    	<constructor-arg value="101"></constructor-arg>
+    	<constructor-arg value="Rahul"></constructor-arg>
+    	
+    	<property name="subjects">
+    		<set>
+    			<value>Java</value>
+    			<value>Spring</value>
+    			<value>Hibernate</value>
+    			<value>Java</value>
+    			<value>Spring</value>
+    		</set>
+    	</property>
+    	
+    	<property name="skills">
+    		<list>
+    			<value>Communication</value>
+    			<value>Problem Solving</value>
+    			<value>Programming</value>
+    		</list>
+    	</property>
+    	
+    	<property name="subjectMarks">
+    		<map>
+    			<entry key="Java" value="90" ></entry>
+    			<entry key="Spring" value="85" ></entry>	
+    			<entry key="Hibernate" value="88" ></entry>
+    			
+    		</map>
+    	</property>
+    	
+    	<property name="hobbies">
+    		<array>
+    			<value>Reading</value>
+    			<value>Playing Cricket</value>
+    			<value>Listening Music</value>
+    		</array>
+    	</property>
+    </bean>
+
+</beans>
