@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<beans xmlns="http://www.springframework.org/schema/beans"
+       xmlns:context="http://www.springframework.org/schema/context"
+       xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+       xsi:schemaLocation="
+       http://www.springframework.org/schema/beans
+       https://www.springframework.org/schema/beans/spring-beans.xsd
+       http://www.springframework.org/schema/context
+       https://www.springframework.org/schema/context/spring-context.xsd">
+       
+       <bean id="department" class="autowiring01.Department">
+       		<property name="departmentId" value="101"></property>
+       		<property name="departmentName" value="CSE"></property>
+       </bean>
+       
+       <bean id="courses" class="autowiring01.Courses">
+       		<property name="courseName">
+       			<set>
+       				<value>Java</value>
+       				<value>Spring</value>
+       				<value>JDBC</value>
+       			</set>
+       		</property>
+       </bean>
+       
+       <bean id="employee" class="autowiring01.Employee" autowire="byName">
+       		<property name="employeeId" value="1001"></property>
+       		<property name="employeeName" value="Aakash Kumar"></property>
+       </bean>
+	
+</beans>
