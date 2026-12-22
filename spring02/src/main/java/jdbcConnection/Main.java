@@ -9,8 +9,15 @@ public class Main {
 		
 		try {
 			Connection con = DriverManager.getConnection(url, username, password);
-			Statement st = con.createStatement();
 			System.out.println("Database connect successfully");
+			
+			Statement st = con.createStatement();
+			ResultSet rs = st.executeQuery("SELECT * FROM courses");
+			
+			while(rs.next())
+			{
+				System.out.println(rs.getInt("id") + " " + rs.getString("course_name"));
+			}
 		}catch (Exception e) {
 			System.out.println(e);
 		}
