@@ -25,6 +25,6 @@ class Shop
 	public void calculateDiscount(double price, Strategy strategy)
 	{
 		double finalPrice = strategy.logic(price);
-		System.out.println("Final Bill : " + (finalPrice));
+		System.out.println("Final Bill: " + (finalPrice));
 	}
 }
