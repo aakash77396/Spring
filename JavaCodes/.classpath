@@ -6,12 +6,5 @@
 		</attributes>
 	</classpathentry>
 	<classpathentry kind="src" path="src"/>
-	<classpathentry kind="lib" path="/Users/aakashkumar/Downloads/spring-aop-6.2.18.jar"/>
-	<classpathentry kind="lib" path="/Users/aakashkumar/Downloads/spring-beans-6.2.18.jar"/>
-	<classpathentry kind="lib" path="/Users/aakashkumar/Downloads/spring-context-support-6.2.18 (1).jar"/>
-	<classpathentry kind="lib" path="/Users/aakashkumar/Downloads/spring-context-support-6.2.18.jar"/>
-	<classpathentry kind="lib" path="/Users/aakashkumar/Downloads/spring-core-6.2.18.jar"/>
-	<classpathentry kind="lib" path="/Users/aakashkumar/Downloads/spring-expression-6.2.18.jar"/>
-	<classpathentry kind="lib" path="/Users/aakashkumar/Downloads/spring-jcl-6.2.18.jar"/>
 	<classpathentry kind="output" path="bin"/>
 </classpath>

@@ -1,5 +1,8 @@
 package Controller;
 
-public class RegisterController {
+import org.springframework.stereotype.Controller;
 
+@Controller
+public class RegisterController {
+		
 }
